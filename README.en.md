@@ -8,16 +8,32 @@ A Traditional Chinese reading family pairing GenKiMin2 with EB Garamond. Names, 
 
 ## Which ZIP do I need?
 
-For horizontal text or native vertical layout, start with TW for contemporary Taiwanese forms.
+**Check the firmware or reading app first.** An X4 running Witch(hunt) Reader can use the compact X3 ZIP. The same X4 running CrossPoint needs CPFont. X4 Classic is a separate model. Check About or System Information for the name and version.
 
-- **X3 with Witch(hunt) Reader** · [Download TW X3](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-X3.zip) to compare the original, K05, K10 and K15. Each family contains Regular and Bold.
-- **Desktop, reading apps or standard KOReader** · [Download TW Original](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) for the native weights, including Medium, and Latin italics.
+These links cover horizontal and native vertical layout. Choose **TW** for contemporary Taiwanese forms or **TC** for traditional letterpress forms. [Compare forms](#forms)
 
-![Choose Standard or Vertical by layout, TW or TC by character forms, then X3, Original, Emboldened or CPFont by device and weight](docs/choose-en.png)
+| Firmware or app | Device or requirement | TW | TC |
+|---|---|---|---|
+| Witch(hunt) Reader 2.58 | X3, X4, X4 Classic, X4 Pro | [X3 compact](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-X3.zip) | [X3 compact](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-X3.zip) |
+| Witch(hunt) Reader 2.58 | TTF fails or you need all four styles | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X3, X4 or external RAM disabled | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X4 Classic or X4 Pro with PSRAM enabled | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Original.zip) |
+| CrossMux (v4 enabled) | X3, X4 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
+| Xteink stock | TTF reading fonts supported, e.g. Licorice | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Original.zip) |
+| Xteink stock | BIN or XTF only | [Convert](docs/READERS.en.md#stock) | [Convert](docs/READERS.en.md#stock) |
+| KOReader, Readest, other TTF apps | Native weights including Medium | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Original.zip) |
+| TTF readers and apps | K05, K10 and K15 with Latin italics | [Heavier TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Emboldened.zip) | [Heavier TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Emboldened.zip) |
 
-[Standard downloads](#standard) · [Vertical downloads](#vertical) · [Compare TW and TC](#forms)
+**X3 in the filename means compact TTF.** It includes the original and all three heavier families, each with Regular and Bold. The CPFont links suggest K10 as a starting point. See [all weights](#standard) for Original, Medium and other options. Choose [Vertical](#vertical) only for clockwise page rotation such as the KOReader Vertical Read patch.
 
-**Font missing from the X3 list?** A four-style TTF family can exceed the firmware’s memory mapping budget and disappear from the list. Move the old family folder back to your computer, copy the compact X3 folder to the card and restart. Overwriting files can leave old italics behind. For all four styles on firmware supporting CPFont v4, choose one CPFont weight such as K10 in the standard table. Keep only one format per family name.
+[Installation, other firmware and troubleshooting](docs/READERS.en.md) · [Open decision chart](docs/choose-en.png)
+
+<details>
+<summary>Show the download decision chart</summary>
+
+![Choose compact TTF, CPFont, standard TTF or conversion by firmware and model, then choose forms and layout](docs/choose-en.png)
+
+</details>
 
 <a id="forms"></a>
 ## Compare character forms
@@ -90,10 +106,12 @@ Native size · [Regular](docs/x3/tc/regular.png) · [K05](docs/x3/tc/k05.png) ·
 
 ## Installation and limitations
 
+Extract the ZIP first. The SD paths below apply to Witch(hunt) Reader and CrossPoint. See the [device guide](docs/READERS.en.md) for other systems.
+
 - **TTF** · Install the desired files or import them into your reading app. Some systems list Medium as a separate family. The Emboldened archive contains three four-style families.
 - **X3** · Original, K05, K10 and K15 each include Regular and Bold only. Copy selected family folders to `/fonts/` on the card. The reduced style count saves resources without reducing coverage.
 - **CPFont v4** · Each archive contains one family at every integer size from 10 through 18 pt with four styles per size. Medium uses Medium and Medium Italic for regular and italic. Keep the directory structure, e.g. `/fonts/GenKiMinEBGaramondTW-K10/GenKiMinEBGaramondTW-K10_16.cpfont`. Use one format per family name. Restart the reader before selecting the family.
-- **Compatibility** · The Witch(hunt) Reader host loader supports the X3 pairs and CPFont files tested here. Its TTF rasterizer may skip complex characters such as 龘 in Original and Bold. CPFont includes that bitmap but loses some ligatures and OpenType features. CrossPoint Reader compatibility was checked against the v4 format only. No physical device tests were performed for this release.
+- **Compatibility** · The Witch(hunt) Reader host loader supports the X3 pairs and CPFont files tested here. Its TTF rasterizer may skip complex characters such as 龘 in Original and Bold. CPFont includes that bitmap but loses some ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. No physical device tests were performed for this release.
 - **Integrity** · Compare downloaded ZIPs with [SHA256SUMS](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/SHA256SUMS). GitHub's source archives contain the tools and documentation. Use the links above for fonts.
 
 ## Credits and license
