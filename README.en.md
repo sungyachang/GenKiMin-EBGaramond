@@ -57,6 +57,24 @@ This preview uses actual TTF glyphs in a software simulation. **For KOReader cho
 | CPFont · K10 | [ZIP · 141.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-K10-CPFont.zip) | [ZIP · 141.0 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-K10-CPFont.zip) |
 | CPFont · K15 | [ZIP · 142.6 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-K15-CPFont.zip) | [ZIP · 142.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-K15-CPFont.zip) |
 
+## Chinese and English on the X3
+
+Compare **Regular, K05, K10 and K15** in a bilingual adaptation of *The Bookshop After the Rain*. Watch where 裡 wraps in the opening sentence, then compare the double *f* in *Coffee* and the spaces inside the letters of *sea*.
+
+Each **528 × 792** page uses the X3 TTFs at 16 pt with two-pass anti-aliasing and Normal darkness. The simulation uses Witch(hunt) Reader’s rasterizer for the text and an X3 screenshot for the footer. Line breaks and gray tones may vary on the device. [Rendering details](docs/BUILD.md#x3-preview)
+
+### TW
+
+![GenKiMin EB Garamond TW full-page comparison at four weights](docs/x3/tw.png)
+
+Native size · [Regular](docs/x3/tw/regular.png) · [K05](docs/x3/tw/k05.png) · [K10](docs/x3/tw/k10.png) · [K15](docs/x3/tw/k15.png)
+
+### TC
+
+![GenKiMin EB Garamond TC full-page comparison at four weights](docs/x3/tc.png)
+
+Native size · [Regular](docs/x3/tc/regular.png) · [K05](docs/x3/tc/k05.png) · [K10](docs/x3/tc/k10.png) · [K15](docs/x3/tc/k15.png)
+
 ## Installation and limitations
 
 - **TTF** · Install the desired files or import them into your reading app. Some systems list Medium as a separate family. The Emboldened archive contains three four-style families.

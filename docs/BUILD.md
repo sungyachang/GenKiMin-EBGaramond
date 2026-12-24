@@ -58,3 +58,12 @@ The standard families retain native vertical tables. For the [clockwise rotation
 ## Reproducibility
 
 This is a functional rebuild recipe. FreeType hinting, library versions and timestamps can affect binary hashes. The release used fontTools 4.57.0 for merging, fontTools 4.69.1 with FreeType 2.13.2 for emboldening and FreeType 2.13.3 for CPFont. The upstream Python converter can be slow. For the release run, a local NumPy optimization packed the same high two bits of each 8-bit coverage sample in scan order, high pixel first, with zero padding after the final pixel. The published wrapper calls the upstream reference converter directly.
+
+<a id="x3-preview"></a>
+## X3 reading simulations
+
+The [TW](x3/tw.png) and [TC](x3/tc.png) grids use the Regular TTF from each of the four families in the corresponding X3 ZIP. The preview inputs were checked byte for byte against those archives. Open the individual pages from the README for the native 528 × 792 images.
+
+The [X3 captures](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing) provided the page geometry and the bottom 47 rows of the Regular screenshot. The first baseline sits at y = 49 px, with 61 px between lines. Each line fits 15 full-width cells of 33 px for Regular or 14 cells of 34 px for the K weights. Paragraphs start one cell in. HarfBuzz shaped the text at 16 pt (2,133/64 pixels per em). Chinese advances were rounded to whole pixels. English words wrap at spaces.
+
+The [Witch(hunt) Reader TTF rasterizer](https://github.com/jpirnay/witchhunt-reader/blob/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/ttf/TtfRasterizer.cpp) used stem fitting. The simulation maps the four coverage levels to 255, 170, 85 and 0 for two-pass anti-aliasing at Normal darkness. The body is typeset on a computer. Mixed-language line breaks, gray levels and physical panel contrast have not been verified on a reader.

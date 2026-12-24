@@ -57,6 +57,24 @@
 | CPFont · K10 | [ZIP · 141.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-K10-CPFont.zip) | [ZIP · 141.0 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-K10-CPFont.zip) |
 | CPFont · K15 | [ZIP · 142.6 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-K15-CPFont.zip) | [ZIP · 142.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-K15-CPFont.zip) |
 
+## X3 中英混排閱讀模擬
+
+用《雨後的書店》的同一段中英對話，比較 **Regular、K05、K10、K15**。留意第一行的「裡」在哪裡換行，再看英文 *Coffee* 的雙 f 和 *sea* 的字腔。
+
+每頁為 **528 × 792 像素**，使用 X3 版 TTF、16 pt、雙階段抗鋸齒（Two-pass）與一般濃度（Normal）。正文由 Witch(hunt) Reader 光柵化器繪製，頁尾沿用 X3 截圖。實機的換行和灰階可能略有差異。[模擬方法](docs/BUILD.md#x3-preview)
+
+### TW 月版
+
+![GenKiMin EB Garamond TW 月版 的四種字重全頁比較](docs/x3/tw.png)
+
+原尺寸 · [Regular](docs/x3/tw/regular.png) · [K05](docs/x3/tw/k05.png) · [K10](docs/x3/tw/k10.png) · [K15](docs/x3/tw/k15.png)
+
+### TC 丹版
+
+![GenKiMin EB Garamond TC 丹版 的四種字重全頁比較](docs/x3/tc.png)
+
+原尺寸 · [Regular](docs/x3/tc/regular.png) · [K05](docs/x3/tc/k05.png) · [K10](docs/x3/tc/k10.png) · [K15](docs/x3/tc/k15.png)
+
 ## 安裝與限制
 
 - **TTF**　解壓縮後安裝需要的字型，或依閱讀器的方式匯入。部分系統會把 Medium 列成獨立家族。原版有完整六種樣式，加粗包有三個家族各四種樣式。
