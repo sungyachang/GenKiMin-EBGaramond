@@ -6,11 +6,23 @@
 
 ![海邊的信，Letters by the Sea。繁體中文與 EB Garamond 斜體混排](docs/reading.png)
 
-## 怎麼選？
+## 該下載哪個 ZIP？
 
-1. **先看排版方式。** 一般橫排、閱讀器原生直排都選下方的普通版。只有在使用 KOReader 整頁旋轉補丁或相同流程時，才選 [Vertical 預旋轉版](#vertical)。
-2. **再看字形。** TW（月版）採用臺灣常見的現代寫法。TC（丹版）保留傳統鉛字印刷風格。兩種都是繁體字，試著比較下圖「青」的下半部與「者」的一點。
-3. **最後看格式。** 電腦與一般閱讀 App 可先下載 TTF 原版。在使用 Witch(hunt) Reader 的 X3 上，可先選 X3 精簡版。如果韌體使用 CPFont v4，下載一個喜歡的字重即可。
+第一次試用，建議從臺灣常見的 TW 月版開始。一般橫排與原生直排都適用。
+
+- **X3 搭配 Witch(hunt) Reader**　[下載 TW 精簡版](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-X3.zip)，一包就能比較原版、K05、K10、K15。每個家族只含 Regular 和 Bold。
+- **電腦、閱讀 App 或一般 KOReader**　[下載 TW 原版](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip)，內含原生 Medium 和西文斜體。
+
+![先依排版選普通版或 Vertical，再選 TW 或 TC，最後依裝置和字重選 X3、Original、Emboldened 或 CPFont](docs/choose-zh.png)
+
+[普通版下載表](#standard) · [Vertical 預旋轉版下載表](#vertical) · [比較 TW 與 TC 字形](#forms)
+
+**X3 找不到剛裝的字型？** 完整四樣式 TTF 可能超過韌體的記憶體映射限制，整個家族都不會列出。請先將同名舊資料夾移回電腦，再複製精簡版的家族資料夾並重新啟動。只覆蓋檔案可能會留下舊斜體。需要四種樣式且韌體支援 CPFont v4 時，可在普通版下載表選一個 CPFont 字重，例如 K10。請勿混裝同名 TTF 和 CPFont。
+
+<a id="forms"></a>
+## 比較字形
+
+TW（月版）採用臺灣常見的現代寫法。TC（丹版）保留傳統鉛字印刷風格。兩種都是繁體字，試著比較下圖「青」的下半部與「者」的一點。
 
 ![TW 與 TC 的青、清、者、直、真、令、為、龍](docs/forms.png)
 
@@ -22,6 +34,7 @@
 - **K05、K10、K15** 由原始 Regular 和 Italic 各自加粗，約略對應 KOReader 的 +½、+1、+1½。每組沿用原生 Bold 和 Bold Italic。加粗後字元稍寬，可能改變換行。
 - **Medium** 直接使用兩套來源字型的原生 Medium。雖然 K10 和 Medium 的目標字重都是 500，字腔、筆畫與間距仍有差異。建議在平常使用的字級比較兩者。
 
+<a id="standard"></a>
 ## 普通版下載
 
 每個連結都是獨立的 ZIP。使用原生直排時請優先選普通版 TTF，直排標點和字形替換仍取決於閱讀軟體。

@@ -6,11 +6,23 @@ A Traditional Chinese reading family pairing GenKiMin2 with EB Garamond. Names, 
 
 ![Letters by the Sea, typeset in Traditional Chinese and English](docs/reading.png)
 
-## Choose a font
+## Which ZIP do I need?
 
-1. **Layout.** For horizontal text or native vertical typesetting, use the standard edition. Choose [Vertical](#vertical) only for a clockwise page rotation workflow.
-2. **Forms.** TW uses contemporary Taiwanese forms. TC reflects traditional letterpress practice. Both cover Traditional Chinese. Compare the lower half of 青 and the dot in 者.
-3. **Format.** Start with Original TTF for desktop and reading apps, X3 TTF for Witch(hunt) Reader on X3, or a single weight for a CPFont v4 reader.
+For horizontal text or native vertical layout, start with TW for contemporary Taiwanese forms.
+
+- **X3 with Witch(hunt) Reader** · [Download TW X3](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-X3.zip) to compare the original, K05, K10 and K15. Each family contains Regular and Bold.
+- **Desktop, reading apps or standard KOReader** · [Download TW Original](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) for the native weights, including Medium, and Latin italics.
+
+![Choose Standard or Vertical by layout, TW or TC by character forms, then X3, Original, Emboldened or CPFont by device and weight](docs/choose-en.png)
+
+[Standard downloads](#standard) · [Vertical downloads](#vertical) · [Compare TW and TC](#forms)
+
+**Font missing from the X3 list?** A four-style TTF family can exceed the firmware’s memory mapping budget and disappear from the list. Move the old family folder back to your computer, copy the compact X3 folder to the card and restart. Overwriting files can leave old italics behind. For all four styles on firmware supporting CPFont v4, choose one CPFont weight such as K10 in the standard table. Keep only one format per family name.
+
+<a id="forms"></a>
+## Compare character forms
+
+TW uses contemporary Taiwanese forms. TC reflects traditional letterpress practice. Both cover Traditional Chinese. Compare the lower half of 青 and the dot in 者.
 
 ![TW and TC forms for eight characters](docs/forms.png)
 
@@ -22,6 +34,7 @@ A Traditional Chinese reading family pairing GenKiMin2 with EB Garamond. Names, 
 - **K05, K10 and K15** approximate KOReader +½, +1 and +1½. Each starts from the original Regular and Italic and keeps native Bold and Bold Italic. Wider advances may change line breaks.
 - **Medium** uses the native Medium designs of both sources. Compare the counters and spacing with K10 at your usual reading size. Both target weight 500.
 
+<a id="standard"></a>
 ## Standard downloads
 
 Each link downloads a separate ZIP. For native vertical layout, use standard TTF with an engine that supports vertical features.
