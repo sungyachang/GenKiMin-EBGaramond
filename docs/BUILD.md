@@ -10,7 +10,7 @@ The [input digests](SOURCES.sha256) identify the exact nine files used for v1.0.
 
 - [GenKiMin2 2.000](https://github.com/ButTaiwan/genyo-font/releases) · GenKiMin2-R.ttc, GenKiMin2-M.ttc, GenKiMin2-B.ttc and SIL_Open_Font_License_1.1.txt in the same folder.
 - [EB Garamond](https://github.com/octaviopardo/EBGaramond12) · six static TTFs, version 1.003, from the [Google Fonts family](https://fonts.google.com/specimen/EB+Garamond). Use the static folder with Regular, Italic, Medium, MediumItalic, Bold and BoldItalic. Check [the license](https://github.com/google/fonts/blob/main/ofl/ebgaramond/OFL.txt) and your input version. Do not substitute the variable files.
-- [font-embolden](https://github.com/sungyachang/font-embolden) at local revision `a742a51bf1c09dc5b3d5b8735cdf8e6545c34dcd`. Use a checkout with all-style emboldening enabled by default. The older `bec4d96` revision preserves bold outlines.
+- [font-embolden](https://github.com/sungyachang/font-embolden) at [`a742a51`](https://github.com/sungyachang/font-embolden/commit/a742a51bf1c09dc5b3d5b8735cdf8e6545c34dcd). Use a checkout with all-style emboldening enabled by default. The older `bec4d96` revision preserves bold outlines.
 - [Witch(hunt) Reader](https://github.com/jpirnay/witchhunt-reader/tree/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/scripts) at 0bdc113eb. Keep fontconvert_sdcard.py, kern_extract.py and kern_reduce.py together.
 
 The included [OFL.txt](../OFL.txt) carries the upstream notices. If changing sources, check the applicable licenses and update the names and notices before distribution.

@@ -1,12 +1,12 @@
 # GenKiMin EB Garamond
 
-[繁體中文](README.md) · **English** · [Download v1.0.0](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/tag/v1.0.0) · [Build and verification](docs/BUILD.md)
+[繁體中文](README.md) · **English** · [Download v1.1.0](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/tag/v1.1.0) · [Build and verification](docs/BUILD.md)
 
 A Traditional Chinese reading family pairing GenKiMin2 with EB Garamond. Names, numbers and italic passages use EB Garamond while Chinese keeps the forms and line metrics of GenKiMin2.
 
 ![Letters by the Sea, typeset in Traditional Chinese and English](docs/reading.png)
 
-> **Version note** · Downloads below are for v1.0.0, which keeps the original bold styles. The next build (v1.1.0, unreleased) also emboldens Bold and Bold Italic.
+> **New in v1.1.0** · K05, K10 and K15 now embolden Bold and Bold Italic alongside the body text. Replace the whole K family when upgrading. You can keep existing Original and Medium installations.
 
 ## Which ZIP do I need?
 
@@ -16,15 +16,15 @@ These links cover horizontal and native vertical layout. Choose **TW** for conte
 
 | Firmware or app | Device or requirement | TW | TC |
 |---|---|---|---|
-| Witch(hunt) Reader 2.58 | X3, X4, X4 Classic, X4 Pro | [X3 compact](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-X3.zip) | [X3 compact](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-X3.zip) |
-| Witch(hunt) Reader 2.58 | TTF fails or you need all four styles | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
-| CrossPoint 2.1.0 | X3, X4 or external RAM disabled | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
-| CrossPoint 2.1.0 | X4 Classic or X4 Pro with PSRAM enabled | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Original.zip) |
-| CrossMux (v4 enabled) | X3, X4 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
-| Xteink stock | TTF reading fonts supported, e.g. Licorice | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Original.zip) |
+| Witch(hunt) Reader 2.58 | X3, X4, X4 Classic, X4 Pro | [X3 compact](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-X3.zip) | [X3 compact](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-X3.zip) |
+| Witch(hunt) Reader 2.58 | TTF fails or you need all four styles | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X3, X4 or external RAM disabled | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X4 Classic or X4 Pro with PSRAM enabled | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-Original.zip) |
+| CrossMux (v4 enabled) | X3, X4 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
+| Xteink stock | TTF reading fonts supported, e.g. Licorice | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-Original.zip) |
 | Xteink stock | BIN or XTF only | [Convert](docs/READERS.en.md#stock) | [Convert](docs/READERS.en.md#stock) |
-| KOReader, Readest, other TTF apps | Native weights including Medium | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Original.zip) |
-| TTF readers and apps | K05, K10 and K15 with Latin italics | [Heavier TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Emboldened.zip) | [Heavier TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Emboldened.zip) |
+| KOReader, Readest, other TTF apps | Native weights including Medium | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-Original.zip) |
+| TTF readers and apps | K05, K10 and K15 with Latin italics | [Heavier TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-Emboldened.zip) | [Heavier TTF](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-Emboldened.zip) |
 
 **X3 in the filename means compact TTF.** It includes the original and all three heavier families, each with Regular and Bold. The CPFont links suggest K10 as a starting point. See [all weights](#standard) for Original, Medium and other options. Choose [Vertical](#vertical) only for clockwise page rotation such as the KOReader Vertical Read patch.
 
@@ -52,7 +52,7 @@ TW uses contemporary Taiwanese forms. TC reflects traditional letterpress practi
 - **K05, K10 and K15** approximate KOReader +½, +1 and +1½. Each level starts from the original outlines. Wider advances may change line breaks.
 - **Medium** uses the native Medium designs of both sources. Compare the counters and spacing with K10 at your usual reading size. Both target weight 500.
 
-**Style weights in the upcoming v1.1.0 build**
+**Style weights in v1.1.0**
 
 ![TW styles across Original, K05, K10 and K15](docs/styles.png)
 
@@ -61,7 +61,7 @@ TW uses contemporary Taiwanese forms. TC reflects traditional letterpress practi
 | Regular / Italic | 400 | 450 | 500 | 550 |
 | Bold / Bold Italic | 700 | 750 | 800 | 850 |
 
-Bold starts from the original Bold face, and Bold Italic from the original Bold Italic. The table shows TTF weight values. Full TTF and CPFont include all four styles. Compact X3 TTF includes Regular and Bold. The same rule applies to TW, TC and both Vertical editions. Original and Medium are unchanged. Replace the whole family when upgrading to avoid mixing versions.
+Bold starts from the original Bold face, and Bold Italic from the original Bold Italic. The table shows TTF weight values. Full TTF and CPFont include all four styles. Compact X3 TTF includes Regular and Bold. The same rule applies to TW, TC and both Vertical editions. Original and Medium are unchanged.
 
 <a id="standard"></a>
 ## Standard downloads
@@ -70,14 +70,14 @@ Each link downloads a separate ZIP. For native vertical layout, use standard TTF
 
 | Package | TW | TC |
 |---|---|---|
-| TTF · Original | [ZIP · 54.8 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original.zip) | [ZIP · 54.8 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Original.zip) |
-| TTF · Emboldened | [ZIP · 110.7 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Emboldened.zip) | [ZIP · 110.8 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Emboldened.zip) |
-| TTF · X3 | [ZIP · 73.7 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-X3.zip) | [ZIP · 73.7 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-X3.zip) |
-| CPFont · Original | [ZIP · 138.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Original-CPFont.zip) | [ZIP · 138.1 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Original-CPFont.zip) |
-| CPFont · Medium | [ZIP · 140.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-Medium-CPFont.zip) | [ZIP · 140.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-Medium-CPFont.zip) |
-| CPFont · K05 | [ZIP · 141.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K05-CPFont.zip) | [ZIP · 141.1 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K05-CPFont.zip) |
-| CPFont · K10 | [ZIP · 143.6 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [ZIP · 143.4 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
-| CPFont · K15 | [ZIP · 144.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TW-K15-CPFont.zip) | [ZIP · 144.0 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TC-K15-CPFont.zip) |
+| TTF · Original | [ZIP · 54.8 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-Original.zip) | [ZIP · 54.8 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-Original.zip) |
+| TTF · Emboldened | [ZIP · 111.8 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-Emboldened.zip) | [ZIP · 111.8 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-Emboldened.zip) |
+| TTF · X3 | [ZIP · 74.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-X3.zip) | [ZIP · 74.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-X3.zip) |
+| CPFont · Original | [ZIP · 138.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-Original-CPFont.zip) | [ZIP · 138.1 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-Original-CPFont.zip) |
+| CPFont · Medium | [ZIP · 140.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-Medium-CPFont.zip) | [ZIP · 140.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-Medium-CPFont.zip) |
+| CPFont · K05 | [ZIP · 142.9 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-K05-CPFont.zip) | [ZIP · 142.7 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-K05-CPFont.zip) |
+| CPFont · K10 | [ZIP · 146.1 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-K10-CPFont.zip) | [ZIP · 145.9 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-K10-CPFont.zip) |
+| CPFont · K15 | [ZIP · 145.6 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TW-K15-CPFont.zip) | [ZIP · 145.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TC-K15-CPFont.zip) |
 
 <a id="vertical"></a>
 ## Vertical editions for rotated pages
@@ -90,14 +90,14 @@ This preview uses actual TTF glyphs in a software simulation. **For KOReader cho
 
 | Package | TW | TC |
 |---|---|---|
-| TTF · Original | [ZIP · 54.6 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-Original.zip) | [ZIP · 54.7 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-Original.zip) |
-| TTF · Emboldened | [ZIP · 110.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-Emboldened.zip) | [ZIP · 110.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-Emboldened.zip) |
-| TTF · X3 | [ZIP · 73.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-X3.zip) | [ZIP · 73.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-X3.zip) |
-| CPFont · Original | [ZIP · 137.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-Original-CPFont.zip) | [ZIP · 137.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-Original-CPFont.zip) |
-| CPFont · Medium | [ZIP · 139.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-Medium-CPFont.zip) | [ZIP · 139.0 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-Medium-CPFont.zip) |
-| CPFont · K05 | [ZIP · 139.9 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-K05-CPFont.zip) | [ZIP · 139.7 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-K05-CPFont.zip) |
-| CPFont · K10 | [ZIP · 141.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-K10-CPFont.zip) | [ZIP · 141.0 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-K10-CPFont.zip) |
-| CPFont · K15 | [ZIP · 142.6 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TWVertical-K15-CPFont.zip) | [ZIP · 142.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/GenKiMinEBGaramond-TCVertical-K15-CPFont.zip) |
+| TTF · Original | [ZIP · 54.6 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TWVertical-Original.zip) | [ZIP · 54.7 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TCVertical-Original.zip) |
+| TTF · Emboldened | [ZIP · 111.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TWVertical-Emboldened.zip) | [ZIP · 111.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TCVertical-Emboldened.zip) |
+| TTF · X3 | [ZIP · 74.0 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TWVertical-X3.zip) | [ZIP · 74.1 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TCVertical-X3.zip) |
+| CPFont · Original | [ZIP · 137.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TWVertical-Original-CPFont.zip) | [ZIP · 137.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TCVertical-Original-CPFont.zip) |
+| CPFont · Medium | [ZIP · 139.2 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TWVertical-Medium-CPFont.zip) | [ZIP · 139.0 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TCVertical-Medium-CPFont.zip) |
+| CPFont · K05 | [ZIP · 141.8 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TWVertical-K05-CPFont.zip) | [ZIP · 141.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TCVertical-K05-CPFont.zip) |
+| CPFont · K10 | [ZIP · 144.7 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TWVertical-K10-CPFont.zip) | [ZIP · 144.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TCVertical-K10-CPFont.zip) |
+| CPFont · K15 | [ZIP · 145.5 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TWVertical-K15-CPFont.zip) | [ZIP · 145.3 MB](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/GenKiMinEBGaramond-TCVertical-K15-CPFont.zip) |
 
 ## Chinese and English on the X3
 
@@ -125,7 +125,7 @@ Extract the ZIP first. The SD paths below apply to Witch(hunt) Reader and CrossP
 - **X3** · Original, K05, K10 and K15 each include Regular and Bold only. Copy selected family folders to `/fonts/` on the card. The reduced style count saves resources without reducing coverage.
 - **CPFont v4** · Each archive contains one family at every integer size from 10 through 18 pt with four styles per size. Medium uses Medium and Medium Italic for regular and italic. Keep the directory structure, e.g. `/fonts/GenKiMinEBGaramondTW-K10/GenKiMinEBGaramondTW-K10_16.cpfont`. Use one format per family name. Restart the reader before selecting the family.
 - **Compatibility** · The Witch(hunt) Reader host loader supports the X3 pairs and CPFont files tested here. Its TTF rasterizer may skip complex characters such as 龘 in Original. CPFont includes that bitmap but loses some ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. No physical device tests were performed for this release.
-- **Integrity** · Compare downloaded ZIPs with [SHA256SUMS](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/SHA256SUMS). GitHub's source archives contain the tools and documentation. Use the links above for fonts.
+- **Integrity** · Compare downloaded ZIPs with [SHA256SUMS](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/SHA256SUMS). GitHub's source archives contain the tools and documentation. Use the links above for fonts.
 
 ## Credits and license
 
