@@ -6,6 +6,8 @@
 
 ![海邊的信，Letters by the Sea。繁體中文與 EB Garamond 斜體混排](docs/reading.png)
 
+> **版本提醒**　下方下載連結仍為 v1.0.0，粗體與粗斜體沿用原版。下一版 v1.1.0 尚未發布，會一併加粗 Bold 和 Bold Italic。
+
 ## 該下載哪個 ZIP？
 
 **先確認你用哪套韌體或閱讀 App。** 同一台 X4，用 Witch(hunt) Reader 可選 X3 精簡版，用 CrossPoint 則要用 CPFont。X4 Classic 和 X4 是不同機型。請在「關於」或「系統資訊」查看名稱和版本。
@@ -47,8 +49,19 @@ TW（月版）採用臺灣常見的現代寫法。TC（丹版）保留傳統鉛�
 ![原版、K05、K10、K15 與 Medium 的中英文比較](docs/weights.png)
 
 - **Original** 收錄 Regular、Medium、Bold 和各自的西文斜體，共六個 TTF。中文在斜體樣式中不會傾斜。
-- **K05、K10、K15** 由原始 Regular 和 Italic 各自加粗，約略對應 KOReader 的 +½、+1、+1½。每組沿用原生 Bold 和 Bold Italic。加粗後字元稍寬，可能改變換行。
+- **K05、K10、K15** 約對應 KOReader 的 +½、+1、+1½。各級距都從原始輪廓加粗，字元前進寬度會略增，可能改變換行。
 - **Medium** 直接使用兩套來源字型的原生 Medium。雖然 K10 和 Medium 的目標字重都是 500，字腔、筆畫與間距仍有差異。建議在平常使用的字級比較兩者。
+
+**下一版 v1.1.0 的字重對照**
+
+![TW 版四種樣式從原始到 K15 的中英文比較](docs/styles.png)
+
+| 樣式 | 原始字重 | K05 | K10 | K15 |
+|---|---:|---:|---:|---:|
+| Regular / Italic | 400 | 450 | 500 | 550 |
+| Bold / Bold Italic | 700 | 750 | 800 | 850 |
+
+以 K10 為例，正文從 Regular 加粗至 500，粗體從原始 Bold 加粗至 800，兩款斜體也各自從對應的原始斜體加粗。表中數值為 TTF 標示的字重。完整 TTF 與 CPFont 都含四種樣式，X3 精簡 TTF 只含 Regular 和 Bold。TW、TC 與兩款 Vertical 都適用。Original 和 Medium 維持原樣。升級時請整組替換，避免混用新舊檔案。
 
 <a id="standard"></a>
 ## 普通版下載
@@ -111,7 +124,7 @@ TW（月版）採用臺灣常見的現代寫法。TC（丹版）保留傳統鉛�
 - **TTF**　解壓縮後安裝需要的字型，或依閱讀器的方式匯入。部分系統會把 Medium 列成獨立家族。原版有完整六種樣式，加粗包有三個家族各四種樣式。
 - **X3 精簡版**　每包包含原版及三套加粗版，各保留 Regular 和 Bold，以減少載入所需的資源。請將選定的家族資料夾複製到記憶卡的 `/fonts/`。精簡版與完整版的字元集相同。
 - **CPFont v4**　每包一種家族，10 到 18 pt 每級 1 pt，每個字級有四種樣式。Medium 包使用 Medium 和 Medium Italic 作為正文與斜體。請保留家族資料夾，例如 `/fonts/GenKiMinEBGaramondTW-K10/GenKiMinEBGaramondTW-K10_16.cpfont`。同名家族請擇一安裝 TTF 或 CPFont。重新啟動閱讀器後選取字型。
-- **相容性**　Witch(hunt) Reader 的主機版能載入 X3 字型組合和 CPFont。TTF 光柵化器可能略過少數複雜字，例如原版與粗體的「龘」。CPFont 有這個字的點陣，但部分西文連字與 OpenType 功能會受限。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證。本版尚未在實機測試。
+- **相容性**　Witch(hunt) Reader 的主機版能載入 X3 字型組合和 CPFont。TTF 光柵化器可能略過少數複雜字，例如 Original 的「龘」。CPFont 有這個字的點陣，但部分西文連字與 OpenType 功能會受限。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證。本版尚未在實機測試。
 - **檔案驗證**　可用 [SHA256SUMS](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/SHA256SUMS) 核對檔案。GitHub 自動產生的 Source code 只含程式和文件，字型請從上表下載。
 
 ## 來源與授權

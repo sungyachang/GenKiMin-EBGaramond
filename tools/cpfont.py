@@ -25,7 +25,7 @@ def build(task):
         for index, style in enumerate(("Regular", "Bold", "Italic", "BoldItalic")):
             if step == "-Medium" and index in (0, 2):
                 style = "Medium" if index == 0 else "MediumItalic"
-            if index in shared:
+            if step == "-Medium" and index in shared:
                 styles[index] = shared[index]
                 continue
             file = fonts / folder / f"{folder}-{style}.ttf"
@@ -41,8 +41,8 @@ def build(task):
             if data.intervals != intervals:
                 raise ValueError(f"Character map mismatch in {file}")
             styles[index] = data
-            # All variants use the unmodified native bold and bold italic designs.
-            if index in (1, 3):
+            # Only Medium shares the original bold faces. Each K family has its own.
+            if not step and index in (1, 3):
                 shared[index] = data
         cp.write_cpfont(styles, str(dest))
         print(dest, flush=True)

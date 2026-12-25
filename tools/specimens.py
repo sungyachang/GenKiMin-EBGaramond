@@ -67,6 +67,18 @@ for i, (label, style, suffix) in enumerate(
     if i < 4:
         draw.line((66, y + 42, 1375, y + 42), fill=rule, width=2)
 save("weights")
+page(582)
+for col, suffix in enumerate(("", "-K05", "-K10", "-K15")):
+    x = 306 + col * 267
+    line(x, 70, suffix.lstrip("-") or "Original", 40, accent)
+    for row, style in enumerate(("Regular", "Italic", "Bold", "BoldItalic")):
+        y = 178 + row * 115
+        if col == 0:
+            line(68, y, "Bold Italic" if row == 3 else style, 40, accent)
+            if row < 3:
+                draw.line((66, y + 39, 1375, y + 39), fill=rule, width=2)
+        line(x, y, "海風 Sea", 52, style=style, suffix=suffix)
+save("styles")
 page(800)
 for i, (r, words) in enumerate([("TWVertical", "TW"), ("TCVertical", "TC")]):
     x = 65 + i * 703

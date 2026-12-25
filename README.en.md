@@ -6,6 +6,8 @@ A Traditional Chinese reading family pairing GenKiMin2 with EB Garamond. Names, 
 
 ![Letters by the Sea, typeset in Traditional Chinese and English](docs/reading.png)
 
+> **Version note** · Downloads below are for v1.0.0, which keeps the original bold styles. The next build (v1.1.0, unreleased) also emboldens Bold and Bold Italic.
+
 ## Which ZIP do I need?
 
 **Check the firmware or reading app first.** An X4 running Witch(hunt) Reader can use the compact X3 ZIP. The same X4 running CrossPoint needs CPFont. X4 Classic is a separate model. Check About or System Information for the name and version.
@@ -47,8 +49,19 @@ TW uses contemporary Taiwanese forms. TC reflects traditional letterpress practi
 ![Regular, three synthetic weights and native Medium](docs/weights.png)
 
 - **Original** includes Regular, Medium, Bold and the three matching Latin italics. Chinese characters stay unslanted.
-- **K05, K10 and K15** approximate KOReader +½, +1 and +1½. Each starts from the original Regular and Italic and keeps native Bold and Bold Italic. Wider advances may change line breaks.
+- **K05, K10 and K15** approximate KOReader +½, +1 and +1½. Each level starts from the original outlines. Wider advances may change line breaks.
 - **Medium** uses the native Medium designs of both sources. Compare the counters and spacing with K10 at your usual reading size. Both target weight 500.
+
+**Style weights in the upcoming v1.1.0 build**
+
+![TW styles across Original, K05, K10 and K15](docs/styles.png)
+
+| Styles | Original | K05 | K10 | K15 |
+|---|---:|---:|---:|---:|
+| Regular / Italic | 400 | 450 | 500 | 550 |
+| Bold / Bold Italic | 700 | 750 | 800 | 850 |
+
+Bold starts from the original Bold face, and Bold Italic from the original Bold Italic. The table shows TTF weight values. Full TTF and CPFont include all four styles. Compact X3 TTF includes Regular and Bold. The same rule applies to TW, TC and both Vertical editions. Original and Medium are unchanged. Replace the whole family when upgrading to avoid mixing versions.
 
 <a id="standard"></a>
 ## Standard downloads
@@ -111,7 +124,7 @@ Extract the ZIP first. The SD paths below apply to Witch(hunt) Reader and CrossP
 - **TTF** · Install the desired files or import them into your reading app. Some systems list Medium as a separate family. The Emboldened archive contains three four-style families.
 - **X3** · Original, K05, K10 and K15 each include Regular and Bold only. Copy selected family folders to `/fonts/` on the card. The reduced style count saves resources without reducing coverage.
 - **CPFont v4** · Each archive contains one family at every integer size from 10 through 18 pt with four styles per size. Medium uses Medium and Medium Italic for regular and italic. Keep the directory structure, e.g. `/fonts/GenKiMinEBGaramondTW-K10/GenKiMinEBGaramondTW-K10_16.cpfont`. Use one format per family name. Restart the reader before selecting the family.
-- **Compatibility** · The Witch(hunt) Reader host loader supports the X3 pairs and CPFont files tested here. Its TTF rasterizer may skip complex characters such as 龘 in Original and Bold. CPFont includes that bitmap but loses some ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. No physical device tests were performed for this release.
+- **Compatibility** · The Witch(hunt) Reader host loader supports the X3 pairs and CPFont files tested here. Its TTF rasterizer may skip complex characters such as 龘 in Original. CPFont includes that bitmap but loses some ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. No physical device tests were performed for this release.
 - **Integrity** · Compare downloaded ZIPs with [SHA256SUMS](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.0.0/SHA256SUMS). GitHub's source archives contain the tools and documentation. Use the links above for fonts.
 
 ## Credits and license

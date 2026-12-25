@@ -16,6 +16,8 @@ def archive(item):
     if len(sources) != count:
         raise ValueError(f"{name}: expected {count} files, found {len(sources)}")
     out = OUT / (name + ".zip")
+    if any("-K" in path.parent.name for path in sources):
+        note += "\nK 系列的每種樣式都依級距加粗，包含粗體與包內提供的粗斜體。更新時請整組替換。\nEach included K style is emboldened from its own source, including bold styles. Replace the entire family when upgrading."
     if "Vertical" in name:
         note += "\n預旋轉版本，僅供整頁順時針旋轉 90° 的排版流程。一般直排請選普通版。\nPre-rotated CJK only for clockwise page rotation. For native vertical text use the standard edition."
         if "CPFont" in name or "X3" in name:

@@ -10,26 +10,28 @@ The [input digests](SOURCES.sha256) identify the exact nine files used for v1.0.
 
 - [GenKiMin2 2.000](https://github.com/ButTaiwan/genyo-font/releases) · GenKiMin2-R.ttc, GenKiMin2-M.ttc, GenKiMin2-B.ttc and SIL_Open_Font_License_1.1.txt in the same folder.
 - [EB Garamond](https://github.com/octaviopardo/EBGaramond12) · six static TTFs, version 1.003, from the [Google Fonts family](https://fonts.google.com/specimen/EB+Garamond). Use the static folder with Regular, Italic, Medium, MediumItalic, Bold and BoldItalic. Check [the license](https://github.com/google/fonts/blob/main/ofl/ebgaramond/OFL.txt) and your input version. Do not substitute the variable files.
-- [font-embolden](https://github.com/sungyachang/font-embolden/tree/bec4d968ca5f305e06451316b568908bd6e925e8) at bec4d96 with default advance expansion and X3 point reduction.
+- [font-embolden](https://github.com/sungyachang/font-embolden) at local revision `a742a51bf1c09dc5b3d5b8735cdf8e6545c34dcd`. Use a checkout with all-style emboldening enabled by default. The older `bec4d96` revision preserves bold outlines.
 - [Witch(hunt) Reader](https://github.com/jpirnay/witchhunt-reader/tree/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/scripts) at 0bdc113eb. Keep fontconvert_sdcard.py, kern_extract.py and kern_reduce.py together.
 
 The included [OFL.txt](../OFL.txt) carries the upstream notices. If changing sources, check the applicable licenses and update the names and notices before distribution.
 
 ## Commands
 
-Replace the first three paths with your local source directories. Run from the repository root.
+Replace the four paths with your local source directories. Run from the repository root.
 
 ```sh
 set -e
 GENKI=/path/to/GenKiMin2-ttc
 LATIN=/path/to/EB_Garamond/static
 READER=/path/to/witchhunt-reader
+EMBOLDEN=/path/to/font-embolden
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install fonttools==4.57.0 freetype-py==2.5.1 Pillow==11.1.0 uharfbuzz==0.57.0 \
-  'git+https://github.com/sungyachang/font-embolden.git@bec4d968ca5f305e06451316b568908bd6e925e8'
+python -m pip install fonttools==4.57.0 freetype-py==2.5.1 Pillow==11.1.0 uharfbuzz==0.57.0
 python tools/merge.py "$GENKI" "$LATIN" build/fonts
 python tools/check_layout.py "$GENKI" "$LATIN" build/fonts
+python -m pip install fonttools==4.69.1 "$EMBOLDEN"
+font-embolden build --help | grep -q -- --keep-bold || exit 1
 for region in TW TC TWVertical TCVertical; do
   family="GenKiMinEBGaramond${region}"
   font-embolden build "build/fonts/$family" --family "$family" -o build/fonts
@@ -42,16 +44,22 @@ python tools/verify.py
 (cd dist && sha256sum -c SHA256SUMS)
 ```
 
+Build all three K families directly from each original family without `--keep-bold`. The default adds 50, 100 or 150 to each style's weight class, expands advances and applies X3 point reduction. Original and Medium alone share native bold bitmaps. The K converter rasterizes all four matching faces at each size.
+
+`tools/verify.py` checks each K manifest against the source and output hashes, expected weight, changed outlines and preserved cmap, GSUB and GPOS. For each edition, size and style it compares the bitmap data across Original, K05, K10 and K15. Reusing a bold bitmap across these levels fails verification.
+
 The original six styles can also be built individually with `python tools/build_font.py --help`. The merge selects the requested TTC face by PostScript name, preserving the 1,000-unit em and CJK line metrics. Latin letters, supported combining accents and printable ASCII come from EB Garamond. Chinese remains unslanted in italic styles. The two Medium styles share the same typographic family as Regular. They have a separate legacy naming group for older style menus.
 
 The standard families retain native vertical tables. For the [clockwise rotation workflow](https://github.com/plateaukao/koreader_patch_vertical_read), the Vertical editions instead select the upstream vertical substitutions, map long dashes to a continuous rule, fit punctuation and rotate the Chinese outlines before merging the Latin donor. This transformation is already present in the Vertical TTF and its CPFont bitmaps. Avoid a second vertical transformation.
 
 ## Release checks
 
+All 48 generated faces passed OpenType Sanitizer with the same layout tag ordering warnings as their sources. In a 36 px unhinted FreeType sample (`AaGgAVToÉoffice123書臺灣明體`), total ink increased from Original through K05, K10 and K15 for each of the four styles in every edition. A mixed Latin and Chinese HarfBuzz sample retained glyph IDs, clusters and offsets. Expanded advances can change line breaks.
+
 - All 24 original faces passed the Unicode mapping check. HarfBuzz matched the donor's Latin clusters, advances and offsets for AV, fi, office, precomposed and decomposed accents in English and Traditional Chinese. The layout check also compares selected Chinese outline coordinates, orientation, weights and slants. The [Vertical preview](vertical.png) rotates rendered lines clockwise in software.
-- The 48 generated faces passed font-embolden verification. The native Bold and Bold Italic outlines, metrics, cmap, GPOS and GSUB matched the originals. Each of the 16 Regular/Bold pairs loaded with the [X3 host harness](https://github.com/sungyachang/font-embolden/blob/bec4d96/tools/reader.cpp) at 10, 12, 16 and 18 pt. The sample 龘 failed in the original regular and bold outlines. Other complex glyphs can also exceed the TTF outline budget.
+- The 48 generated faces passed font-embolden verification. Each of the 16 Regular/Bold pairs loaded with the [X3 host harness](https://github.com/sungyachang/font-embolden/blob/bec4d96/tools/reader.cpp) at 10, 12, 16 and 18 pt. The sample 龘 failed in Original Regular and Bold and rendered in both styles at all three K levels. Other complex glyphs can also exceed the TTF outline budget.
 - The CPFont conversion visits each style's Unicode cmap. Each upright style has 33,593 mappings in 2,071 intervals, each italic style 33,499 in 2,076. The different coverage is inherited from the Latin donors. CPFont preserves only a subset of layout features. The release converter kept five encoded ligature pairs per style where supported. It cannot express all unencoded substitutions.
-- All 180 CPFont v4 files have four slots at 2 bits per pixel. The verifier checks the appropriate character map for each slot, metadata counts, bitmap offsets and lengths, selected ink including 龘, packaged contents, OFL notices and archive hashes. The native bold slots are reused for each size within an edition.
+- All 180 CPFont v4 files have four slots at 2 bits per pixel. The verifier checks the appropriate character map for each slot, metadata counts, bitmap offsets and lengths, selected ink including 龘, packaged contents, OFL notices and archive hashes.
 - [SdCardFont](https://github.com/jpirnay/witchhunt-reader/blob/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/SdCardFont.cpp) was exercised with [sd_smoke.cpp](../tools/sd_smoke.cpp), linked against Witch(hunt) Reader's host libraries with its stdio storage shim. Prewarming all four styles produces four missing lookups for the reader's automatically added U+FFFD. A separate replacement-only test produces the same count. U+FFFD is absent from the source coverage.
 - [CrossPoint Reader's loader](https://github.com/crosspoint-reader/crosspoint-reader/blob/2.1.0/lib/EpdFont/SdCardFont.cpp) was checked at format level only. The v4 layout has 32-byte style records and limits of 4,096 intervals, 65,536 glyphs and 4,096 kerning entries per side. These tests do not measure device memory or test the KOReader patch on a reader.
 

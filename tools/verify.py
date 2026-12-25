@@ -1,11 +1,12 @@
 """Check CPFont v4 slots, character coverage and bitmap bounds; test every ZIP."""
 
 import hashlib
+import json
 import struct
 import zipfile
 
 from fontTools.ttLib import TTFont
-from package import BUILD, OUT, ROOT, packages
+from package import BUILD, OUT, ROOT, STEPS, packages
 
 
 def require(condition, message):
@@ -16,6 +17,7 @@ def require(condition, message):
 def check_font(path, codes):
     blob = path.read_bytes()
     require(struct.unpack_from("<8sHHB", blob) == (b"CPFONT\0\0", 4, 1, 4), path)
+    fingerprints = []
     end = 160
     for slot in range(4):
         style, ni, ng, _, _, _, kl, kr, l, r, n, start = struct.unpack_from(
@@ -48,8 +50,61 @@ def check_font(path, codes):
             ):
                 raise ValueError(f"{path}: empty glyph U+{cp:04X}")
             total += length
+        fingerprints.append(
+            hashlib.sha256(memoryview(blob)[end : end + total]).digest()
+        )
         end += total
     require(end == len(blob), path)
+    return fingerprints
+
+
+def check_variant(path, face):
+    family, step = path.parent.name.rsplit("-K", 1)
+    style = path.stem.rsplit("-", 1)[1]
+    source = BUILD / "fonts" / family / f"{family}-{style}.ttf"
+    manifest = json.loads((path.parent / "manifest.json").read_text())
+    record = manifest["files"][path.name]
+    weight = (700 if style.startswith("Bold") else 400) + int(step) * 10
+    require(
+        manifest["keep_bold"] is False
+        and record["source"] == source.name
+        and record["source_sha256"] == hashlib.sha256(source.read_bytes()).hexdigest()
+        and record["sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
+        and record["weight"] == face["OS/2"].usWeightClass == weight
+        and record["strength"] > 0
+        and record["advance_delta"] > 0
+        and not record["degenerate"],
+        f"Invalid emboldening manifest or weight for {path}",
+    )
+    with TTFont(source) as base:
+        require(
+            face.reader["glyf"] != base.reader["glyf"], f"Unchanged outlines in {path}"
+        )
+        for tag in ("cmap", "GSUB", "GPOS"):
+            require(face.reader[tag] == base.reader[tag], f"Changed {tag} in {path}")
+
+
+def check_bitmaps(paths, codes):
+    fingerprints = {}
+    for path in paths:
+        name, size = path.stem.rsplit("_", 1)
+        require(name == path.parent.name, path)
+        fingerprints[name, size] = check_font(path, codes)
+    for name, size in fingerprints:
+        if "-" in name:
+            continue
+        for slot in range(4):
+            variants = {fingerprints[name + step, size][slot] for step in STEPS}
+            require(
+                len(variants) == len(STEPS),
+                f"Repeated bitmap in {name} {size}pt slot {slot}",
+            )
+            if slot in (1, 3):
+                require(
+                    fingerprints[name, size][slot]
+                    == fingerprints[name + "-Medium", size][slot],
+                    f"Changed Medium bold in {name} {size}pt slot {slot}",
+                )
 
 
 if __name__ == "__main__":
@@ -77,19 +132,11 @@ if __name__ == "__main__":
                     require(
                         g.xMin == 0 and g.xMax == advance, f"Discontinuous dash in {p}"
                     )
-            if "-K" in p.name and "Bold" in p.name:
-                original = p.parent.name.split("-K")[0]
-                style = p.name.rsplit("-", 1)[1]
-                with TTFont(BUILD / "fonts" / original / f"{original}-{style}") as base:
-                    for tag in ("glyf", "cmap", "hmtx", "GSUB", "GPOS"):
-                        require(
-                            face.reader[tag] == base.reader[tag],
-                            f"Changed {tag} in {p}",
-                        )
+            if "-K" in p.parent.name:
+                check_variant(p, face)
             for tag in face.reader.tables:
                 face.reader[tag]
-    for path in bitmaps:
-        check_font(path, codes)
+    check_bitmaps(bitmaps, codes)
     sums = {}
     for name, files, count, _ in packages():
         path = OUT / (name + ".zip")
