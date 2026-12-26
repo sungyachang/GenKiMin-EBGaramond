@@ -124,7 +124,8 @@ Extract the ZIP first. The SD paths below apply to Witch(hunt) Reader and CrossP
 - **TTF** · Install the desired files or import them into your reading app. Some systems list Medium as a separate family. The Emboldened archive contains three four-style families.
 - **X3** · Original, K05, K10 and K15 each include Regular and Bold only. Copy selected family folders to `/fonts/` on the card. The reduced style count saves resources without reducing coverage.
 - **CPFont v4** · Each archive contains one family at every integer size from 10 through 18 pt with four styles per size. Medium uses Medium and Medium Italic for regular and italic. Keep the directory structure, e.g. `/fonts/GenKiMinEBGaramondTW-K10/GenKiMinEBGaramondTW-K10_16.cpfont`. Use one format per family name. Restart the reader before selecting the family.
-- **Compatibility** · The Witch(hunt) Reader host loader supports the X3 pairs and CPFont files tested here. Its TTF rasterizer may skip complex characters such as 龘 in Original. CPFont includes that bitmap but loses some ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. No physical device tests were performed for this release.
+- **Device testing** · The font displayed correctly on an XTEINK X3 running Witch(hunt) Reader.
+- **Compatibility** · The Witch(hunt) Reader host loader supports the X3 pairs and CPFont files tested here. Its TTF rasterizer may skip complex characters such as 龘 in Original. CPFont includes that bitmap but loses some ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing.
 - **Integrity** · Compare downloaded ZIPs with [SHA256SUMS](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/SHA256SUMS). GitHub's source archives contain the tools and documentation. Use the links above for fonts.
 
 ## Credits and license
