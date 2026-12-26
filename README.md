@@ -124,7 +124,8 @@ TW（月版）採用臺灣常見的現代寫法。TC（丹版）保留傳統鉛�
 - **TTF**　解壓縮後安裝需要的字型，或依閱讀器的方式匯入。部分系統會把 Medium 列成獨立家族。原版有完整六種樣式，加粗包有三個家族各四種樣式。
 - **X3 精簡版**　每包包含原版及三套加粗版，各保留 Regular 和 Bold，以減少載入所需的資源。請將選定的家族資料夾複製到記憶卡的 `/fonts/`。精簡版與完整版的字元集相同。
 - **CPFont v4**　每包一種家族，10 到 18 pt 每級 1 pt，每個字級有四種樣式。Medium 包使用 Medium 和 Medium Italic 作為正文與斜體。請保留家族資料夾，例如 `/fonts/GenKiMinEBGaramondTW-K10/GenKiMinEBGaramondTW-K10_16.cpfont`。同名家族請擇一安裝 TTF 或 CPFont。重新啟動閱讀器後選取字型。
-- **相容性**　Witch(hunt) Reader 的主機版能載入 X3 字型組合和 CPFont。TTF 光柵化器可能略過少數複雜字，例如 Original 的「龘」。CPFont 有這個字的點陣，但部分西文連字與 OpenType 功能會受限。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證。本版尚未在實機測試。
+- **實機測試**　已在搭載 Witch(hunt) Reader 的 XTEINK X3 上確認字型可正常顯示。
+- **相容性**　Witch(hunt) Reader 的主機版能載入 X3 字型組合和 CPFont。TTF 光柵化器可能略過少數複雜字，例如 Original 的「龘」。CPFont 有這個字的點陣，但部分西文連字與 OpenType 功能會受限。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證。
 - **檔案驗證**　可用 [SHA256SUMS](https://github.com/sungyachang/GenKiMin-EBGaramond/releases/download/v1.1.0/SHA256SUMS) 核對檔案。GitHub 自動產生的 Source code 只含程式和文件，字型請從上表下載。
 
 ## 來源與授權
